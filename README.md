@@ -1,32 +1,32 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/epoch-hero-dark.svg">
-  <img alt="Michel William, Data &amp; ML Engineer: Data Engineering &amp; Machine Learning. Building reliable pipelines, ML systems, and intelligent tools. Cinema monitor and arcade lattice displaying 232 contributions across 73 active days, 7-day streak, and 1 stars." src="./assets/epoch-hero-light.svg" width="100%">
+  <img alt="Michel William, Data &amp; ML Engineer: Data Engineering &amp; Machine Learning. Reproducible biomedical ML, ETL pipelines, and rigorous model validation. Cinema monitor and arcade lattice displaying 298 contributions across 77 active days, 7-day streak, and 1 stars." src="./assets/epoch-hero-light.svg" width="100%">
 </picture>
 </p>
 
-<p align="center"><b>Michel William</b> · Data &amp; ML Engineer<br>Data Engineering &amp; Machine Learning. Building reliable pipelines, ML systems, and intelligent tools.</p>
+<p align="center"><b>Michel William</b> · Data &amp; ML Engineer<br>Data Engineering &amp; Machine Learning. Reproducible biomedical ML, ETL pipelines, and rigorous model validation.</p>
 
-<p align="center"><a href="mailto:wmakpodo@st.ug.edu.gh"><img src="./assets/links/email.svg" alt="wmakpodo@st.ug.edu.gh" height="28"></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/michel-william-mk"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a></p>
 
-> **Pipeline brief.** I build data-driven systems and machine learning workflows — spanning predictive modeling, multi-omics deep learning, expert systems, and end-to-end engineering pipelines.
+> **Pipeline brief.** I build data-driven machine learning systems with a focus on honest validation — from-scratch paper reproductions and batch-effect forensics in TCGA/GTEx & Rahi RNA-seq cohorts to schema-shaping ETL pipelines, telecom churn analytics, and NLP.
 >
-> **Currently training / building:** Exploring scalable data pipelines, feature engineering, and production machine learning.
+> **Currently training / building:** Building validated Acute Lymphoblastic & Myeloid Leukaemia classifiers (`leukemia-classifier`, `leukemia-tcga-gtex`) and auditing multi-omics ML claims (`leukemia-reproduction`).
 
-**Core stack:** `Python` · `SQL` · `PyTorch` · `Spark` · `dbt` · `Airflow` · `TypeScript`
+**Core stack:** `Python` · `scikit-learn` · `TensorFlow` · `pandas` · `NumPy` · `Flask` · `TypeScript`
 
 #### Focus areas
 
-- End-to-end data pipelines & ETL
-- Predictive modeling & deep learning
-- Reproducible ML workflows
+- Biomedical & multi-omics ML validation (ALL & AML)
+- Paper reproduction & batch-effect forensics
+- ETL pipelines, tabular churn & NLP modeling
 
 #### Telemetry & scoreboard
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/epoch-telemetry-dark.svg">
-  <img alt="ML lab telemetry: 365-day activity waveform, weekday rhythm dial (busiest on THU), high scores (1 stars, 232 contributions, 73 active days, peak 14 on 3 November 2026), and featured project agents. Languages: TypeScript 56%, Jupyter Notebook 18%, JavaScript 13%, HTML 5%, Python 3%." src="./assets/epoch-telemetry-light.svg" width="100%">
+  <img alt="ML lab telemetry: 365-day activity waveform, weekday rhythm dial (busiest on TUE), high scores (1 stars, 298 contributions, 77 active days, peak 39 on 1 December 2026), and featured project agents. Languages: TypeScript 42%, Jupyter Notebook 33%, JavaScript 10%, Python 7%, HTML 4%." src="./assets/epoch-telemetry-light.svg" width="100%">
 </picture>
 </p>
 
@@ -44,18 +44,18 @@
 
 #### Selected pipelines & models
 
-- `MDL-01` **[multi-omics-leukemia-prediction](https://github.com/0verdoz/multi-omics-leukemia-prediction)**  
+- `MDL-01` **[leukemia-classifier](https://github.com/0verdoz/leukemia-classifier)** — Acute Lymphoblastic Leukaemia (ALL) vs normal-blood classifier (ROC-AUC 0.9834, real signal verified) with a schema-shaping ETL pipeline and web front-end.  
   <sub>Python</sub>
-- `MDL-02` **[AI_psych_expert_system](https://github.com/0verdoz/AI_psych_expert_system)** — The Mood 'n Stress Scale Expert System is a modern, user-friendly web application built with TypeScript, designed to support mental health and personal well-being. The AI helps users assess their stress and mood levels using validated tools like the Perceived Stress Scale, provides gentle insights into potential issues.  
-  <sub>TypeScript</sub>
-- `MDL-03` **[ml_project1](https://github.com/0verdoz/ml_project1)**  
+- `MDL-02` **[leukemia-reproduction](https://github.com/0verdoz/leukemia-reproduction)** — Clean from-scratch reproduction of Abbasi et al. 2024 (Heliyon e25369) - the paper predicts tumour_confirmed, not leukaemia, and its 100% accuracy does not reproduce.  
   <sub>Python</sub>
-- `MDL-04` **[rsa](https://github.com/0verdoz/rsa)** — Gamified Visualizer for how Public Key Cryptography and RSA works.  
-  <sub>TypeScript · ★ 1</sub>
+- `MDL-03` **[leukemia-tcga-gtex](https://github.com/0verdoz/leukemia-tcga-gtex)** — TCGA+GTEx AML classifier - every model scores ROC-AUC 1.0000 and it is a batch artefact, not leukaemia biology.  
+  <sub>Python</sub>
+- `MDL-04` **[telecom-churn-prediction](https://github.com/0verdoz/telecom-churn-prediction)** — End-to-end churn prediction and retention business case across 100,000 telecom customers and 101 joined demographic & usage features.  
+  <sub>Jupyter Notebook</sub>
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/epoch-end-dark.svg">
-  <img alt="Checkpoint slate: Clean pipelines. Reproducible models. Open to collaborate." src="./assets/epoch-end-light.svg" width="100%">
+  <img alt="Checkpoint slate: Clean pipelines. Honest benchmarks. Open to collaborate." src="./assets/epoch-end-light.svg" width="100%">
 </picture>
 </p>

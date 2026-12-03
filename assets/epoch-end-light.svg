@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="Clean pipelines. Reproducible models. Open to collaborate. @0verdoz · 232 contributions · 1 stars · checkpoint v73">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="Clean pipelines. Honest benchmarks. Open to collaborate. @0verdoz · 298 contributions · 1 stars · checkpoint v77">
 <rect width="1200" height="200" rx="16" fill="#ffffff" stroke="#dce3ed"/>
 <g transform="translate(52 36)">
   <rect x="0" y="22" width="148" height="104" rx="8" fill="#14171f" stroke="#dce3ed"/>
@@ -9,11 +9,11 @@
   </g>
   <text x="14" y="50" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1.2" fill="#94a3b8">EPOCH // FINAL</text>
   <line x1="14" y1="60" x2="134" y2="60" stroke="#2d3444"/>
-  <text x="14" y="82" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff">CKPT v73</text>
+  <text x="14" y="82" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#ffffff">CKPT v77</text>
   <text x="14" y="106" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#34d399">STATUS: CONVERGED</text>
 </g>
-<text x="236" y="92" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', ui-sans-serif, -apple-system, sans-serif" font-size="26" font-weight="700" fill="#0b0e14">Clean pipelines. Reproducible models. Open to collaborate.</text>
-<text x="236" y="124" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#525c70">@0verdoz · 232 contributions · 1 stars · checkpoint v73</text>
+<text x="236" y="92" font-family="'Helvetica Neue', Helvetica, Arial, 'Segoe UI', ui-sans-serif, -apple-system, sans-serif" font-size="26" font-weight="700" fill="#0b0e14">Clean pipelines. Honest benchmarks. Open to collaborate.</text>
+<text x="236" y="124" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#525c70">@0verdoz · 298 contributions · 1 stars · checkpoint v77</text>
 <path d="M980 152l13 -9a16 16 0 1 0 0 18z" fill="#ca8a04"/>
 <circle cx="1014" cy="152" r="2.5" fill="#0284c7" opacity="0.75"/><circle cx="1038" cy="152" r="2.5" fill="#0284c7" opacity="0.75"/><circle cx="1062" cy="152" r="2.5" fill="#0284c7" opacity="0.75"/><circle cx="1086" cy="152" r="2.5" fill="#0284c7" opacity="0.75"/><circle cx="1110" cy="152" r="5" fill="#d97706" opacity="1"/>
 </svg>
